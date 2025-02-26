@@ -9,8 +9,8 @@ Welcome to the libshvproto-rs wiki!
 | `<foo:bar>d"2025-01-06"` | `["!shvM", "{foo":"bar"}, "!shvT", "DateTime", "2025-01-06"]` |
 | `i{}`   | `["!shvT", "IMap", {}]` |
 | `i{1:2}`   | `["!shvT", "IMap", {"1":2}]` |
-| `x"6162ab"`   | `["!shvT", "HexBlob", "6162ab"]` |
-| `b"ab\31"`   | `["!shvT", "Blob", "ab\u0031"]` |
+| `x"6162a1"`   | `["!shvT", "Blob", "6162a1"]` |
+| `b"ab\a1"`   | `["!shvT", "Blob", "6162a1"]` |
 | `123` | `123` |
 | `123u` | `123` |
 | `1.25p-2` | `0.3125` |
