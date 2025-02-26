@@ -6,7 +6,7 @@ Welcome to the libshvproto-rs wiki!
 | ------ | ------ |
 | `<foo:bar>42`   | `["!shvM", "foo":"bar", 42]` |
 | `d"2025-01-06"` | `["!shvT": "DateTime", "2025-01-06"]` |
-| `<foo:bar>d"2025-01-06"` | `["!shvT", "DateTime", "!shvM", "{foo":"bar"}, "2025-01-06"]` |
+| `<foo:bar>d"2025-01-06"` | `["!shvM", "{foo":"bar"}, "!shvT", "DateTime", "2025-01-06"]` |
 | `i{}`   | `["!shvT", "IMap", {}]` |
 | `i{1:2}`   | `["!shvT", "IMap", {"1":2}]` |
 | `x"6162ab"`   | `["!shvT", "HexBlob", "6162ab"]` |
