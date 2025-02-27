@@ -5,6 +5,7 @@ Welcome to the libshvproto-rs wiki!
 | CPON   | JSON |
 | ------ | ------ |
 | `<foo:bar, 1:2>42`   | `["!shvM", {"foo": "bar", "1": 2}, 42]` |
+| `<foo:bar, 1:2>[1,2,3]`   | `["!shvM", {"foo": "bar", "1": 2}, [1,2,3]]` |
 | `d"2025-01-06"` | `["!shvT": "DateTime", "2025-01-06"]` |
 | `<foo:bar>d"2025-01-06"` | `["!shvM", {"foo":"bar"}, "!shvT", "DateTime", "2025-01-06"]` |
 | `i{}`   | `["!shvT", "IMap", {}]` |
